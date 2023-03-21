@@ -15,3 +15,7 @@ La seconde partie a été reprise et améliorée lors du semestre de Printemps, 
 ## Conception
 
 * [Cahier des charges](cahier-des-charges)
+
+## Architecture
+
+![MusiQuali](https://user-images.githubusercontent.com/104433873/226648978-2974518b-8930-45c4-9b97-dbc841579cf2.png)
