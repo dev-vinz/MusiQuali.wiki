@@ -6,7 +6,7 @@ La plateforme joue ensuite un extrait d'une musique aléatoire de la playlist, d
 
 L'utilisateur peut ensuite consulter un rapide classement des scores des autres utilisateurs de la plateforme.
 
-Afin de gérer les musiques enregistrées dans la plateforme, il existe des utilisateurs administrateurs.
+Afin de gérer les musiques enregistrées dans la plateforme, il existe partie administrative qui permet de paramétrer le jeu.
 
 ## Contraintes
 
@@ -17,7 +17,7 @@ Afin de gérer les musiques enregistrées dans la plateforme, il existe des util
 * Respecter les contraintes d'architecture du projet Spring SP ;
 * Deux types d'utilisateurs (admin et user) pour la maintenance du jeu et les joueurs ;
 * Un administrateur doit pouvoir lire, ajouter, modifier ou supprimer des musiques de la plateforme ;
-* Un utilisateur doit pouvoir jouer au jeu, consulter ses statistiques et voir un classement parmi les autres utilisateurs ;
+* Un utilisateur doit pouvoir s'inscrire, se connecter, jouer au jeu, consulter ses statistiques et voir un classement parmi les autres utilisateurs ;
 * Interagir avec l'API de Deezer.
 
 ## Objectifs secondaires
