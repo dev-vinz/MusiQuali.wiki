@@ -10,7 +10,7 @@ La première partie du projet a été effectuée lors du semestre d'Automne par 
 
 [*🔗 Rendu Final SA 2022*](https://github.com/dev-vinz/Spring-MusiQuali/releases)
 
-La seconde partie a été reprise et améliorée lors du semestre d'Automne, par [Vincent Jeannin](https://github.com/dev-vinz) et [Théo Vuilliomenet](https://github.com/horace-papoux).
+La seconde partie a été reprise et améliorée lors du semestre de Printemps, par [Vincent Jeannin](https://github.com/dev-vinz) et [Théo Vuilliomenet](https://github.com/horace-papoux).
 
 ## Conception
 
