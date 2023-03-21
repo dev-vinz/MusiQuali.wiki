@@ -1,6 +1,6 @@
 # MusiQuali
 
-*Un jeu musical en ligne de qualité*
+*🎶 Un jeu musical en ligne de qualité 🎶*
 
 ## Informations
 
