@@ -18,4 +18,4 @@ La seconde partie a été reprise et améliorée lors du semestre de Printemps, 
 
 ## Architecture
 
-![MusiQuali](https://user-images.githubusercontent.com/104433873/226648978-2974518b-8930-45c4-9b97-dbc841579cf2.png)
+![MusiQuali-Architecture](https://user-images.githubusercontent.com/104433873/226654559-fea4bb88-0120-43b2-b4a8-f559c3256f13.png)
