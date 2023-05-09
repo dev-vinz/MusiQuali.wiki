@@ -8,9 +8,11 @@ Projet réalisé dans le cours de JEE / Spring de la [HE-Arc Ingénierie](https:
 
 La première partie du projet a été effectuée lors du semestre d'Automne par [Vincent Jeannin](https://github.com/dev-vinz).
 
-[*🔗 Rendu Final SA 2022*](https://github.com/dev-vinz/Spring-MusiQuali/releases)
+[*🔗 Rendu Final SA 2022*](https://github.com/dev-vinz/Spring-MusiQuali/releases/tag/V1.0.1)
 
 La seconde partie a été reprise et améliorée lors du semestre de Printemps, par [Vincent Jeannin](https://github.com/dev-vinz) et [Théo Vuilliomenet](https://github.com/horace-papoux).
+
+[*🔗 Rendu Final SP 2023*](https://github.com/dev-vinz/Spring-MusiQuali/releases/tag/V2.0.1)
 
 ## Conception
 
@@ -18,4 +20,4 @@ La seconde partie a été reprise et améliorée lors du semestre de Printemps, 
 
 ## Architecture
 
-![MusiQuali-Architecture](https://user-images.githubusercontent.com/104433873/226654559-fea4bb88-0120-43b2-b4a8-f559c3256f13.png)
+![MusiQuali](https://github.com/dev-vinz/Spring-MusiQuali/assets/48490315/6536a555-0724-4875-b5fe-871847a3f387)
