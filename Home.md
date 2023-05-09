@@ -12,7 +12,7 @@ La première partie du projet a été effectuée lors du semestre d'Automne par 
 
 La seconde partie a été reprise et améliorée lors du semestre de Printemps, par [Vincent Jeannin](https://github.com/dev-vinz) et [Théo Vuilliomenet](https://github.com/horace-papoux).
 
-[*🔗 Rendu Final SP 2023*](https://github.com/dev-vinz/Spring-MusiQuali/releases/tag/V2.0.1)
+[*🔗 Rendu Final SP 2023*](https://github.com/dev-vinz/Spring-MusiQuali/releases/tag/V2.0.2)
 
 ## Conception
 
