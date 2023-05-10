@@ -20,4 +20,4 @@ La seconde partie a été reprise et améliorée lors du semestre de Printemps, 
 
 ## Architecture
 
-![MusiQuali](https://github.com/dev-vinz/Spring-MusiQuali/assets/48490315/6536a555-0724-4875-b5fe-871847a3f387)
+![MusiQuali](https://github.com/dev-vinz/Spring-MusiQuali/assets/48490315/fb43fca4-98b4-4587-a88b-3ecd72451f53)
